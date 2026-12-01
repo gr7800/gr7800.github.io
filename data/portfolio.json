@@ -1,0 +1,1036 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "note": "All portfolio content lives here. Edit via #/admin (or by hand) — no code changes needed. Use {{years}} anywhere for computed years of experience."
+  },
+  "universal": {
+    "color": "#fe9119",
+    "darkTheme": {
+      "color": "#ffffff",
+      "backgroundColor": "#0a101a",
+      "navBgColor": "#0f1624"
+    },
+    "lightTheme": {
+      "color": "black",
+      "backgroundColor": "#edf2f8",
+      "navBgColor": "#d5e2f1"
+    }
+  },
+  "labels": {
+    "nav": {
+      "home": "HOME",
+      "about": "ABOUT",
+      "project": "PROJECT",
+      "github": "GITHUB",
+      "skills": "SKILLS",
+      "contact": "CONTACT",
+      "resume": "RESUME"
+    },
+    "hello_text": "Hello",
+    "intro_text": "My name is",
+    "resume_button": "Resume",
+    "download_resume_title": "Download Resume",
+    "downloading_text": "Opening resume…",
+    "welcome_toast": "Welcome to my Portfolio 😊",
+    "light_mode_toast": "Light Mode ☀️",
+    "dark_mode_toast": "Dark Mode 🌑",
+    "about_title": "About {{name}}",
+    "experience_title": {
+      "prefix": "My",
+      "highlight": "Experience",
+      "suffix": ""
+    },
+    "education_title": {
+      "prefix": "My",
+      "highlight": "Education",
+      "suffix": ""
+    },
+    "projects_title": {
+      "prefix": "My",
+      "highlight": "Projects",
+      "suffix": ""
+    },
+    "github_title": {
+      "prefix": "GitHub",
+      "highlight": "Overview",
+      "suffix": ""
+    },
+    "skills_title": {
+      "prefix": "My",
+      "highlight": "Technical",
+      "suffix": "Skills"
+    },
+    "tech_stacks_label": "TECH STACKS:",
+    "certifications_label": "CERTIFICATIONS:",
+    "group_project": "Group Project:",
+    "individual_project": "Individual Project",
+    "duration_label": "Duration:",
+    "private_repo_toast": "This repository is private for some reasons.🙂!",
+    "form_success_title": "Thanks for contacting me 🙂",
+    "form_success_text": "Form submitted successfully. I'll reply soon!",
+    "form_error_title": "Something went wrong!",
+    "form_cleared": "Form has been Cleared !",
+    "clear_button": "Clear",
+    "footer_text": "Designed and built with ❤️ by {{name}}, {{year}}. All rights reserved.",
+    "view_classic": "Classic",
+    "view_studio": "Studio"
+  },
+  "profile": {
+    "first_name": "Guddu",
+    "meddle_name": "",
+    "last_name": "Tiwari",
+    "full_name": "Guddu Tiwari",
+    "profile_image": "./assets/profile-round.jpg",
+    "designation": "Senior Full Stack Software Engineer",
+    "company_name": "KIMP",
+    "date_of_joining": "01 August 2025",
+    "date_of_IT": "01-07-2022",
+    "location": "Balrampur, UP, India",
+    "mobile": "7800142610",
+    "mobile_alt": "7524091255",
+    "email": "gt29015@gmail.com",
+    "github_username": "Gr7800",
+    "linkedin_handle": "http://www.linkedin.com/in/guddu-tiwari-57b841230/",
+    "github_handle": "https://github.com/Gr7800",
+    "website": "https://gr7800.github.io/",
+    "resume": "#/resume",
+    "resume_url": "#/resume",
+    "email_img": "./assets/emailimg.png",
+    "profile_img_bg": "./assets/yellowBrushImg.png",
+    "stop_form": false,
+    "tagline": "Senior Full Stack Engineer,",
+    "social_icons": [
+      {
+        "link": "https://www.linkedin.com/in/guddu-tiwari-57b841230/",
+        "name": "LinkeDin",
+        "type": "linkedin",
+        "color": "#0a66c2",
+        "icon": ""
+      },
+      {
+        "link": "https://github.com/gr7800",
+        "name": "GitHub",
+        "type": "github",
+        "color": "#3f3d55",
+        "icon": ""
+      },
+      {
+        "link": "mailto:gt29015@gmail.com",
+        "name": "Email",
+        "type": "email",
+        "color": "#f04244",
+        "icon": ""
+      },
+      {
+        "link": "tel:+917800142610",
+        "name": "Phone or WhatsApp",
+        "type": "phone",
+        "color": "#4db946",
+        "icon": ""
+      }
+    ],
+    "short_title": "Senior Full Stack",
+    "status": "Open to senior full stack & AI engineering roles",
+    "resume_drive_url": "https://drive.google.com/file/d/1uGspjyk-gKX_5r7DHaXXCbqIKKznWvXU/view?usp=sharing"
+  },
+  "hero_orbit": [
+    "React JS",
+    "Next JS (App Router)",
+    "TypeScript",
+    "Node JS",
+    "PostgreSQL",
+    "tRPC",
+    "Prisma ORM",
+    "Claude API",
+    "OpenAI API · Whisper",
+    "Redis Caching"
+  ],
+  "logo_img": {
+    "hii_logo": "./assets/hii_gif.gif"
+  },
+  "marquee": [
+    "Senior Full Stack Engineer",
+    "Next.js · React · TypeScript",
+    "Multi-Tenant SaaS",
+    "PostgreSQL RLS",
+    "tRPC · Prisma",
+    "AI Agents & Workflows",
+    "Claude · OpenAI · Whisper",
+    "Trigger.dev",
+    "Stripe Billing",
+    "4+ Years"
+  ],
+  "about_me": {
+    "image": "./assets/AboutImg.gif",
+    "contents": [
+      {
+        "content": "Hi, I'm {{name}}, a Senior Full Stack Software Engineer at KIMP (Markham, Canada · Remote), based in Balrampur, UP, India."
+      },
+      {
+        "content": "{{years}}+ years of production experience architecting scalable multi-tenant SaaS applications, high-concurrency APIs and event-driven AI workflows using Next.js (App Router), React, TypeScript, Node.js, tRPC and PostgreSQL."
+      },
+      {
+        "content": "Specialized in high-velocity product execution, serverless background workers and AI agent automation with the OpenAI & Claude APIs, Whisper and Trigger.dev."
+      },
+      {
+        "content": "Proven track record: 10x engineering velocity with AI coding workflows (Claude), 65% faster web performance, 50% lower payment checkout latency, a 92 SEO score and rigorous code quality gates."
+      }
+    ]
+  },
+  "experience": [
+    {
+      "company_logo": "",
+      "company_name": "KIMP",
+      "role": "Senior Software Developer",
+      "duration": "Aug 2025 – Present",
+      "website": "https://www.kimp.io/",
+      "address": "Markham, Canada - Remote",
+      "bullets": [
+        "**Spearheaded end-to-end product engineering for Agent360**, a multi-tenant SaaS CRM built with **Next.js, React, TypeScript, tRPC, Prisma and PostgreSQL**, establishing absolute data isolation via PostgreSQL Row-Level Security (RLS) to eliminate cross-tenant data leak risks.",
+        "**Engineered event-driven background queues** and automated lead campaigns using **Trigger.dev**, boosting system fault tolerance and reducing background job failure rates significantly.",
+        "**Implemented Stripe Subscription Billing** featuring wallet-based credit top-ups, recurring tiers and automatic payment retry mechanisms, reducing involuntary subscription churn and optimizing revenue loops.",
+        "**Integrated OpenAI & Claude LLM APIs with Twilio** to automate voice call transcriptions (Whisper) and generate context-aware sales messaging, driving higher customer lead conversions.",
+        "**Built real-time notification infrastructure** with **Ably, Firebase**, and automated email ingestion via **Gmail OAuth**, improving platform user engagement."
+      ],
+      "tech_stacks": "Next.js | React | TypeScript | tRPC | Prisma | PostgreSQL (RLS) | Trigger.dev | Stripe | OpenAI | Claude API | Whisper | Twilio | Ably | Firebase"
+    },
+    {
+      "company_logo": "./assets/cimetlogo.svg",
+      "company_name": "CIMET",
+      "role": "Software Developer",
+      "duration": "Sep 2024 – Jul 2025",
+      "website": "https://www.cimet.com.au/",
+      "address": "Jaipur, India / Sydney, Australia",
+      "bullets": [
+        "**Engineered high-scale frontend features** for CIMET's enterprise white-label comparison platform (cimet.com.au), empowering energy, utility and broadband product switching across Australia.",
+        "**Reduced application load times by 65%** by executing aggressive caching strategies, structural code-splitting and lazy loading.",
+        "**Slashed code smells by 25%** through automated quality gates using **SonarQube, ESLint** and modular refactoring.",
+        "**Achieved a 92 SEO score** by designing search-optimized content flows and dynamic lead-capture forms powered by **Keystone.js**."
+      ],
+      "tech_stacks": "React.js | Next.js | Keystone.js | SonarQube | ESLint | Code-splitting | Caching"
+    },
+    {
+      "company_logo": "./assets/pipllilogo.jpg",
+      "bgColor": "blue",
+      "company_name": "Pipli Technologies Pvt Ltd",
+      "role": "Software Developer",
+      "duration": "Jul 2022 – Sep 2024",
+      "website": "https://pipli.com/",
+      "address": "Mumbai, India",
+      "bullets": [
+        "**Developed enterprise customer intelligence dashboards** and admin management portals using **React.js, Next.js and Chakra UI**.",
+        "**Integrated BillDesk Payment Gateway**, cutting transaction processing latency by **50%** and increasing payment completion rates.",
+        "**Reduced code redundancy by 30%** by authoring a standardized, reusable UI component design system across multiple client platforms."
+      ],
+      "tech_stacks": "React.js | Next.js | Chakra UI | BillDesk | Design System"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master of Computer Applications (MCA)",
+      "school": "Chandigarh University (UGC-DEB)",
+      "duration": "Apr 2022 – Jan 2024",
+      "address": "Mohali, Punjab"
+    },
+    {
+      "degree": "Full Stack Web Development",
+      "school": "Masai School",
+      "duration": "2022 – 2023",
+      "address": ""
+    },
+    {
+      "degree": "Bachelor of Computer Applications (BCA)",
+      "school": "Siddharth University",
+      "duration": "Jul 2018 – Aug 2021",
+      "address": "Siddharth Nagar, UP"
+    }
+  ],
+  "certifications": "HackerRank — React · JavaScript · Node.js",
+  "projects": [
+    {
+      "image": "",
+      "file": "agent360.fig",
+      "name": "Agent360 — Multi-Tenant SaaS CRM",
+      "kind": "Production · KIMP",
+      "description": "End-to-end product engineering for a multi-tenant CRM. PostgreSQL Row-Level Security enforces absolute tenant isolation, Trigger.dev powers event-driven lead campaigns, Stripe handles wallet top-ups, tiers and auto-retry billing, and Claude/OpenAI + Twilio + Whisper turn voice calls into context-aware sales messaging.",
+      "tech_stacks": "Next.js | TypeScript | tRPC | Prisma | PostgreSQL RLS | Trigger.dev | Stripe | Claude API | OpenAI | Twilio | Ably",
+      "github": "",
+      "is_github_private": true,
+      "deploy_link": "https://agent360.io",
+      "status": "live",
+      "short_name": "Agent360",
+      "kind_short": "Multi-tenant SaaS CRM · KIMP",
+      "hue": 160,
+      "outcomes": [
+        "Zero cross-tenant leak surface via RLS",
+        "Stripe billing: wallet top-ups, tiers, auto-retry",
+        "Real-time notifications with Ably + Firebase"
+      ],
+      "deployed_on": "agent360.io"
+    },
+    {
+      "image": "",
+      "file": "collegehub.fig",
+      "name": "CollegeHub — Multi-Tenant Engine",
+      "kind": "Architecture project",
+      "description": "A portal that isolates each school's data within a single unified codebase. Supabase + PostgreSQL RLS policies scope every query to its tenant, Prisma provides typed data access, and Vitest guards the isolation contract.",
+      "tech_stacks": "Next.js | Supabase | PostgreSQL RLS | Prisma | Vitest",
+      "github": "",
+      "is_github_private": false,
+      "deploy_link": "https://collegehub-g.vercel.app",
+      "status": "live",
+      "short_name": "CollegeHub",
+      "kind_short": "Multi-tenant engine · Architecture",
+      "hue": 190,
+      "outcomes": [
+        "Tenant scoping enforced in the database",
+        "Typed data access with Prisma",
+        "Isolation covered by Vitest"
+      ],
+      "deployed_on": "Vercel"
+    },
+    {
+      "image": "",
+      "file": "cimet-platform.fig",
+      "name": "CIMET White-Label Comparison Platform",
+      "kind": "Production · CIMET",
+      "description": "High-scale frontend features for an enterprise white-label comparison platform powering energy, utility and broadband switching across Australia — 65% faster load times, 25% fewer code smells and a 92 SEO score.",
+      "tech_stacks": "React | Next.js | Keystone.js | SonarQube | ESLint",
+      "github": "",
+      "is_github_private": true,
+      "deploy_link": "https://www.cimet.com.au/",
+      "deployed_on": "cimet.com.au",
+      "status": "shipped",
+      "short_name": "CIMET Platform",
+      "kind_short": "White-label comparison · Australia",
+      "hue": 35,
+      "outcomes": [
+        "65% faster load times",
+        "25% fewer code smells",
+        "92 SEO score"
+      ]
+    },
+    {
+      "image": "",
+      "file": "pipli-dashboards.fig",
+      "name": "Pipli Enterprise Dashboards + BillDesk",
+      "kind": "Production · Pipli Technologies",
+      "description": "Enterprise customer-intelligence dashboards and admin portals, a BillDesk payment gateway integration that cut transaction latency by 50%, and a reusable component design system that reduced UI code redundancy by 30%.",
+      "tech_stacks": "React.js | Next.js | Chakra UI | BillDesk | Design System",
+      "github": "",
+      "is_github_private": true,
+      "deploy_link": "",
+      "status": "shipped",
+      "short_name": "Pipli + BillDesk",
+      "kind_short": "Enterprise dashboards · Payments",
+      "hue": 265,
+      "outcomes": [
+        "50% lower transaction latency",
+        "Higher payment completion",
+        "30% less UI redundancy"
+      ],
+      "deployed_on": ""
+    },
+    {
+      "image": "",
+      "name": "Developer Portfolio — Data-Driven CMS",
+      "kind": "Personal project · Live",
+      "description": "This site: two switchable experiences (Classic and a 3D Studio view) rendered entirely from one JSON file, a built-in admin CMS with live preview that publishes straight to GitHub, and an A4 resume generated from the same data. Three.js halo, GSAP ScrollTrigger + Lenis motion, scroll-driven code typewriter and a 3D skill orbit.",
+      "tech_stacks": "React | Three.js | GSAP | Lenis | Chakra UI | GitHub API | GitHub Pages",
+      "github": "",
+      "is_github_private": true,
+      "deploy_link": "https://gr7800.github.io/",
+      "deployed_on": "GitHub Pages",
+      "file": "portfolio.fig",
+      "status": "live",
+      "short_name": "This Portfolio",
+      "kind_short": "Data-driven site · CMS · 3D",
+      "hue": 85,
+      "outcomes": [
+        "Zero-code content updates via #/admin",
+        "Classic ⇄ Studio views with 3D motion",
+        "Resume generated from the same data"
+      ]
+    }
+  ],
+  "github": {
+    "github_username": "gr7800",
+    "github_stats": [
+      {
+        "name": "stats",
+        "light_theme_link": "https://github-readme-stats.vercel.app/api?username=gr7800&show_icons=true&locale=en&theme=tokyonight",
+        "dark_theme_link": "https://github-readme-stats.vercel.app/api?username=gr7800&show_icons=true&locale=en&layout=compact&theme=flag-india"
+      },
+      {
+        "name": "streak",
+        "light_theme_link": "https://github-readme-streak-stats.herokuapp.com/?user=gr7800&show_icons=true&locale=en&theme=tokyonight",
+        "dark_theme_link": "https://github-readme-streak-stats.herokuapp.com/?user=gr7800&show_icons=true&locale=en&theme=flag-india"
+      },
+      {
+        "name": "languages",
+        "light_theme_link": "https://github-readme-stats.vercel.app/api/top-langs?username=gr7800&show_icons=true&locale=en&layout=compact&theme=tokyonight",
+        "dark_theme_link": "https://github-readme-stats.vercel.app/api/top-langs?username=gr7800&show_icons=true&locale=en&layout=compact&theme=flag-india"
+      }
+    ],
+    "stats": [
+      {
+        "number": "{{years}}y",
+        "title": "Total",
+        "subTitle": "Experience"
+      },
+      {
+        "number": 30,
+        "title": "Projects",
+        "subTitle": "Done"
+      },
+      {
+        "number": 10,
+        "title": "Projects",
+        "subTitle": "Company"
+      },
+      {
+        "number": 900,
+        "title": "DSA",
+        "subTitle": "Solved (OJ)"
+      }
+    ],
+    "profile_url": "https://github.com/gr7800"
+  },
+  "skills": [
+    {
+      "name": "JavaScript",
+      "image": "./assets/javascript.svg"
+    },
+    {
+      "name": "TypeScript",
+      "image": "./assets/Typescript.png"
+    },
+    {
+      "name": "SQL",
+      "image": "./assets/postgresql.svg"
+    },
+    {
+      "name": "HTML5",
+      "image": "./assets/html.svg"
+    },
+    {
+      "name": "CSS3",
+      "image": "./assets/css.svg"
+    },
+    {
+      "name": "React JS",
+      "image": "./assets/react.svg"
+    },
+    {
+      "name": "Next JS (App Router)",
+      "image": "./assets/nextjs.png"
+    },
+    {
+      "name": "Redux Toolkit",
+      "image": "./assets/redux.svg"
+    },
+    {
+      "name": "Tailwind CSS",
+      "image": "./assets/tailwindcss.svg"
+    },
+    {
+      "name": "Chakra UI",
+      "image": "./assets/chakraui.png"
+    },
+    {
+      "name": "Node JS",
+      "image": "./assets/nodejs.svg"
+    },
+    {
+      "name": "Express",
+      "image": "./assets/express.svg"
+    },
+    {
+      "name": "tRPC",
+      "image": "./assets/icons/trpc.svg"
+    },
+    {
+      "name": "REST APIs",
+      "image": "./assets/api.svg"
+    },
+    {
+      "name": "GraphQL",
+      "image": "./assets/graphql.svg"
+    },
+    {
+      "name": "Webhooks & OAuth",
+      "image": "./assets/api.svg"
+    },
+    {
+      "name": "PostgreSQL",
+      "image": "./assets/postgresql.svg"
+    },
+    {
+      "name": "Prisma ORM",
+      "image": "./assets/prisma.svg"
+    },
+    {
+      "name": "Supabase",
+      "image": "./assets/icons/supabase.svg"
+    },
+    {
+      "name": "MongoDB",
+      "image": "./assets/mongodb.svg"
+    },
+    {
+      "name": "Elasticsearch",
+      "image": "./assets/elasticsearch.svg"
+    },
+    {
+      "name": "Redis Caching",
+      "image": "./assets/icons/redis.svg"
+    },
+    {
+      "name": "Multi-Tenant SaaS · RLS · RBAC",
+      "image": "./assets/postgresql.svg"
+    },
+    {
+      "name": "Claude API",
+      "image": "./assets/icons/anthropic.svg"
+    },
+    {
+      "name": "OpenAI API · Whisper",
+      "image": "./assets/icons/openai.svg"
+    },
+    {
+      "name": "AI Agents & Prompt Engineering",
+      "image": "./assets/copilot.svg"
+    },
+    {
+      "name": "Stripe Billing",
+      "image": "./assets/icons/stripe.svg"
+    },
+    {
+      "name": "Twilio",
+      "image": "./assets/icons/twilio.svg"
+    },
+    {
+      "name": "Vercel Enterprise",
+      "image": "./assets/icons/vercel.svg"
+    },
+    {
+      "name": "GitHub Actions CI/CD",
+      "image": "./assets/githubactions.svg"
+    },
+    {
+      "name": "Git",
+      "image": "./assets/git.svg"
+    },
+    {
+      "name": "Vitest",
+      "image": "./assets/icons/vitest.svg"
+    },
+    {
+      "name": "SonarQube",
+      "image": "./assets/sonarqube.svg"
+    },
+    {
+      "name": "ESLint",
+      "image": "./assets/eslint.svg"
+    }
+  ],
+  "skill_groups": [
+    {
+      "label": "Languages & Core",
+      "items": [
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "SQL",
+        "HTML5",
+        "CSS3"
+      ]
+    },
+    {
+      "label": "Frontend Architecture",
+      "items": [
+        "React.js",
+        "Next.js (App Router)",
+        "Redux Toolkit",
+        "Tailwind CSS",
+        "Chakra UI"
+      ]
+    },
+    {
+      "label": "Backend & APIs",
+      "items": [
+        "Node.js",
+        "Express.js",
+        "tRPC",
+        "RESTful APIs",
+        "GraphQL",
+        "Webhooks",
+        "OAuth"
+      ]
+    },
+    {
+      "label": "Databases & Scaling",
+      "items": [
+        "PostgreSQL",
+        "Prisma ORM",
+        "Supabase (BaaS)",
+        "MongoDB",
+        "Elasticsearch",
+        "Redis Caching"
+      ]
+    },
+    {
+      "label": "Cloud & Security",
+      "items": [
+        "Multi-Tenant SaaS",
+        "Row-Level Security (RLS)",
+        "Role-Based Access Control (RBAC)",
+        "Serverless Scaling"
+      ]
+    },
+    {
+      "label": "AI & Automation",
+      "items": [
+        "Claude API",
+        "OpenAI API",
+        "Whisper",
+        "AI Agents & Workflows",
+        "Prompt Engineering",
+        "Trigger.dev"
+      ]
+    },
+    {
+      "label": "DevOps & Testing",
+      "items": [
+        "Vercel Enterprise",
+        "GitHub Actions CI/CD",
+        "Git",
+        "Vitest",
+        "Playwright",
+        "SonarQube",
+        "ESLint"
+      ]
+    }
+  ],
+  "contact": {
+    "contact_title": "Contact",
+    "contact_subtitle": "Get In Touch",
+    "social_buttons": [
+      {
+        "name": "LinkedIn",
+        "link": "https://www.linkedin.com/in/guddu-tiwari-57b841230/",
+        "color": "#0a66c2",
+        "icon": "linkedin",
+        "title": "Guddu Tiwari LinkedIn"
+      },
+      {
+        "name": "GitHub",
+        "link": "https://github.com/Gr7800",
+        "color": "#3f3d55",
+        "icon": "github",
+        "title": "Gr7800 GitHub"
+      },
+      {
+        "name": "Email",
+        "link": "mailto:gt29015@gmail.com",
+        "color": "#f04244",
+        "icon": "email",
+        "title": "gt29015@gmail.com"
+      },
+      {
+        "name": "Phone",
+        "link": "tel:+917800142610",
+        "color": "#4db946",
+        "icon": "phone",
+        "title": "Call & WhatsApp: 7800142610"
+      }
+    ],
+    "form_fields": [
+      {
+        "name": "name",
+        "type": "text",
+        "placeholder": "Full Name",
+        "required": true,
+        "maxLength": 100
+      },
+      {
+        "name": "email",
+        "type": "email",
+        "placeholder": "Email",
+        "required": true
+      },
+      {
+        "name": "number",
+        "type": "text",
+        "placeholder": "Phone",
+        "required": true,
+        "minLength": 10,
+        "maxLength": 10
+      },
+      {
+        "name": "message",
+        "type": "textarea",
+        "placeholder": "Your Message",
+        "required": true,
+        "rows": 5
+      }
+    ],
+    "form_endpoint": "https://api.web3forms.com/submit",
+    "form_access_key": "9ef85adb-bab0-4af8-8ac6-b56dd364e6ed"
+  },
+  "aos": {
+    "offset": 100,
+    "duration": 800,
+    "easing": "ease-in-out",
+    "once": true
+  },
+  "motion": {
+    "respect_reduced_motion": false,
+    "hero_autoplay": true,
+    "compile_seconds": 4.2,
+    "hold_seconds": 2.6
+  },
+  "studio": {
+    "nav": [
+      {
+        "id": "about",
+        "label": "About"
+      },
+      {
+        "id": "work",
+        "label": "Work"
+      },
+      {
+        "id": "stack",
+        "label": "Stack"
+      },
+      {
+        "id": "log",
+        "label": "Experience"
+      },
+      {
+        "id": "contact",
+        "label": "Contact"
+      }
+    ],
+    "cta_label": "Let's talk",
+    "hero": {
+      "portrait_designer_image": "./assets/guddu-designer.jpg",
+      "portrait_live_image": "./assets/guddu.jpg",
+      "design_file": "portfolio.fig — Hero",
+      "code_file": "hero.tsx",
+      "layers": [
+        "portrait.image",
+        "halo.mesh",
+        "heading.text",
+        "stack.chip"
+      ],
+      "left_tag": "architect",
+      "right_tag": "engineer",
+      "left_foot": "Schema / Intent",
+      "right_foot": "Logic / Build",
+      "label_blueprint": "01 · Designer",
+      "label_live": "02 · Developer",
+      "code_stack": [
+        "Next.js",
+        "tRPC",
+        "AI"
+      ],
+      "lede": "Multi-tenant SaaS, high-concurrency APIs & event-driven AI workflows — Next.js, tRPC, PostgreSQL. Based in {{location}}.",
+      "cta_primary": "View case studies",
+      "cta_secondary": "$ ./contact.sh",
+      "scroll_cue": "scroll to compile",
+      "build_note": "build passing in 1.2s",
+      "hover_hint": "hover ↕ to scrub the build",
+      "recompile_label": "Recompile",
+      "show_3d_ring": false
+    },
+    "sections": {
+      "about": {
+        "index": "01",
+        "label": "About",
+        "kicker": "README.md",
+        "title": "From blueprint to live build — systems that scale, ship, and stay isolated."
+      },
+      "work": {
+        "index": "02",
+        "label": "Selected Work",
+        "kicker": "mockup → live build",
+        "title": "Production systems, engineered end to end."
+      },
+      "stack": {
+        "index": "03",
+        "label": "Stack",
+        "kicker": "hover or tap to trace a request",
+        "title": "Every interface is wired to the infrastructure behind it."
+      },
+      "log": {
+        "index": "04",
+        "label": "Experience",
+        "kicker": "git log --oneline --graph",
+        "title": "A commit history of shipped production work."
+      },
+      "contact": {
+        "index": "05",
+        "label": "Contact",
+        "kicker": "~/contact.sh",
+        "title": "Have a system to architect? Let's ship it."
+      }
+    },
+    "about": {
+      "summary": "{{years}}+ years of production experience architecting scalable multi-tenant SaaS applications, high-concurrency APIs and event-driven AI workflows with Next.js (App Router), React, TypeScript, Node.js, tRPC and PostgreSQL.",
+      "summary_tail": "Specialized in high-velocity product execution, serverless background workers and AI agent automation — OpenAI, Claude API, Whisper, Trigger.dev — with rigorous code-quality gates.",
+      "chips": [
+        "Full Stack",
+        "Multi-Tenant SaaS",
+        "AI-Augmented",
+        "Remote-ready"
+      ],
+      "docblock": [
+        {
+          "key": "@author",
+          "value": "{{name}}"
+        },
+        {
+          "key": "@role",
+          "value": "{{title}}"
+        },
+        {
+          "key": "@based",
+          "value": "{{location}}"
+        },
+        {
+          "key": "@current",
+          "value": "Senior Software Developer @ KIMP"
+        },
+        {
+          "key": "@stack",
+          "value": "Next.js · tRPC · PostgreSQL · AI"
+        },
+        {
+          "key": "@status",
+          "value": "● open to opportunities"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "{{years_int}}+",
+        "label": "Years in production",
+        "note": "since 07/2022"
+      },
+      {
+        "value": "10x",
+        "label": "Engineering velocity",
+        "note": "AI coding workflows (Claude)"
+      },
+      {
+        "value": "65%",
+        "label": "Faster load times",
+        "note": "caching · code-splitting"
+      },
+      {
+        "value": "50%",
+        "label": "Lower checkout latency",
+        "note": "BillDesk gateway"
+      },
+      {
+        "value": "92",
+        "label": "SEO score",
+        "note": "search-optimized flows"
+      }
+    ],
+    "stack_matrix": {
+      "left": {
+        "title": "Interface & AI",
+        "items": [
+          {
+            "id": "react",
+            "name": "React.js",
+            "links": [
+              "node",
+              "trpc",
+              "rest"
+            ]
+          },
+          {
+            "id": "next",
+            "name": "Next.js (App Router)",
+            "links": [
+              "trpc",
+              "prisma",
+              "vercel",
+              "supabase"
+            ]
+          },
+          {
+            "id": "ts",
+            "name": "TypeScript",
+            "links": [
+              "trpc",
+              "prisma",
+              "node",
+              "vitest"
+            ]
+          },
+          {
+            "id": "redux",
+            "name": "Redux Toolkit",
+            "links": [
+              "rest",
+              "redis"
+            ]
+          },
+          {
+            "id": "tailwind",
+            "name": "Tailwind · Chakra UI",
+            "links": [
+              "vercel",
+              "playwright"
+            ]
+          },
+          {
+            "id": "claude",
+            "name": "Claude API",
+            "links": [
+              "trigger",
+              "webhooks",
+              "postgres"
+            ]
+          },
+          {
+            "id": "openai",
+            "name": "OpenAI · Whisper",
+            "links": [
+              "trigger",
+              "node",
+              "webhooks"
+            ]
+          },
+          {
+            "id": "agents",
+            "name": "AI Agents & Workflows",
+            "links": [
+              "trigger",
+              "postgres",
+              "redis"
+            ]
+          }
+        ]
+      },
+      "right": {
+        "title": "Backend & Infra",
+        "items": [
+          {
+            "id": "node",
+            "name": "Node.js · Express"
+          },
+          {
+            "id": "trpc",
+            "name": "tRPC"
+          },
+          {
+            "id": "rest",
+            "name": "REST · GraphQL"
+          },
+          {
+            "id": "postgres",
+            "name": "PostgreSQL + RLS"
+          },
+          {
+            "id": "prisma",
+            "name": "Prisma ORM"
+          },
+          {
+            "id": "supabase",
+            "name": "Supabase"
+          },
+          {
+            "id": "redis",
+            "name": "Redis Caching"
+          },
+          {
+            "id": "trigger",
+            "name": "Trigger.dev"
+          },
+          {
+            "id": "webhooks",
+            "name": "Webhooks · OAuth"
+          },
+          {
+            "id": "vercel",
+            "name": "Vercel · GitHub Actions"
+          },
+          {
+            "id": "vitest",
+            "name": "Vitest"
+          },
+          {
+            "id": "playwright",
+            "name": "Playwright"
+          }
+        ]
+      }
+    },
+    "contact": {
+      "terminal_title": "~/contact.sh — zsh",
+      "big_cta": "LET'S BUILD",
+      "help_text": "commands: whoami · email · phone · linkedin · github · resume · clear",
+      "links": [
+        "linkedin",
+        "github",
+        "resume",
+        "portfolio"
+      ]
+    },
+    "footer_status": "Open to select work · build passing"
+  },
+  "resume": {
+    "headline": "{{title}}",
+    "summary": "**{{title}}** with **{{years_int}}+ years of production experience** architecting scalable multi-tenant SaaS applications, high-concurrency APIs and event-driven AI workflows using **Next.js (App Router), React, TypeScript, Node.js, tRPC and PostgreSQL**. Specialized in high-velocity product execution, serverless background workers and AI agent automation (OpenAI, Claude API, Whisper, Trigger.dev). Proven track record of deploying AI coding workflows (Claude) to achieve **10x engineering velocity**, accelerating web performance by **65%**, slashing payment checkout latency by **50%**, and enforcing rigorous code quality gates.",
+    "highlights": [
+      {
+        "value": "10x",
+        "label": "AI-assisted velocity"
+      },
+      {
+        "value": "65%",
+        "label": "Faster load times"
+      },
+      {
+        "value": "50%",
+        "label": "Lower checkout latency"
+      },
+      {
+        "value": "92",
+        "label": "SEO score"
+      }
+    ],
+    "key_project": {
+      "name": "CollegeHub — Multi-Tenant Engine",
+      "description": "Next.js, Supabase, PostgreSQL RLS, Prisma & Vitest portal isolating school data within a unified codebase.",
+      "link": "https://collegehub-g.vercel.app"
+    },
+    "accent_color": "#2563eb",
+    "show_photo": false
+  },
+  "admin": {
+    "github_owner": "gr7800",
+    "github_repo": "gr7800.github.io",
+    "publish_targets": [
+      {
+        "label": "Live site (public)",
+        "repo": "gr7800.github.io",
+        "branch": "gh-pages",
+        "path": "data/portfolio.json",
+        "enabled": true
+      },
+      {
+        "label": "Source (private)",
+        "repo": "my-portfolio",
+        "branch": "code",
+        "path": "public/data/portfolio.json",
+        "enabled": true
+      }
+    ]
+  }
+}
